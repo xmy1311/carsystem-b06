@@ -1,0 +1,26 @@
+{
+  "_nota": "Reglas de negocio y metas. Los valores marcados PROVISIONAL los define el equipo (E-Commerce y gerencia) y se declaran en negocio.md.",
+  "precios": {
+    "margenMinimoPct": 15,
+    "descuentoTallerPct": 10,
+    "vigenciaHoras": 48,
+    "_estado": "PROVISIONAL"
+  },
+  "ofertaInauguracion": {
+    "activa": false,
+    "descuentoPct": 0,
+    "vigenteHasta": null,
+    "_estado": "PROVISIONAL: la define E-Commerce; nunca baja del costo + margen mínimo"
+  },
+  "metas": {
+    "medianaRespuestaHoras": 2,
+    "tasaCierrePct": 50,
+    "respuestasAutomaticasPct": 60,
+    "conCanalPct": 100,
+    "_estado": "PROVISIONAL: la guía pide tiempo menor a 4 h y cierre igual o mayor a 45,8 %"
+  },
+  "limites": { "cantidadMaxima": 50 },
+  "canales": ["WhatsApp", "Mostrador", "Teléfono", "Correo", "Instagram"],
+  "tiposCliente": ["taller", "particular"],
+  "motivosPerdida": ["Precio", "Compró a competidor", "Respuesta tardía", "Sin disponibilidad", "Sin seguimiento"]
+}

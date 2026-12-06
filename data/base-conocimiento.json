@@ -1,0 +1,12 @@
+{
+  "_nota": "Base de conocimiento que usa Gemini. La llena el frente de Contenidos (mínimo 10 preguntas). Solo datos del caso; nunca precios.",
+  "version": "0.1",
+  "preguntas": [
+    {
+      "id": "BC-00",
+      "pregunta": "EJEMPLO — reemplazar: ¿Qué necesito para confirmar la compatibilidad de un repuesto?",
+      "respuesta": "Marca, línea y año del vehículo y, si es posible, una foto de la pieza o de la placa.",
+      "fuente": "Contenidos"
+    }
+  ]
+}

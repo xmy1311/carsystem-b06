@@ -1,0 +1,33 @@
+DESPLIEGUE — Carsystem (Una solicitud, un hilo)
+
+CON QUÉ SE HIZO
+- Next.js (App Router) + React + Tailwind CSS.
+- Datos: Supabase (Postgres). En local, store en memoria si no hay variables.
+- IA: Gemini (modelo en GEMINI_MODEL, por defecto gemini-2.5-flash) llamada desde el servidor.
+- Correos/seguimiento: Make (webhook). [configurar MAKE_WEBHOOK_URL]
+- Tablero: Power BI Desktop, conector Web a /api/reporte. Archivo .pbix en docs/.
+
+DÓNDE QUEDÓ
+- Repositorio: [URL de GitHub]
+- Aplicación publicada: [URL de Vercel con HTTPS]
+- Base de datos: proyecto de Supabase [región/URL, sin claves aquí]
+
+CÓMO SE ENTRA
+- Abrir https://carsystem-six.vercel.app/ingresar y escribir el correo invitado.
+- Un usuario de prueba por rol (cliente, asesor, gerencia), definido en la variable INVITADOS de Vercel.
+- Acceso vigente hasta el 12/12/2026, 11:59 p. m. Con externo@gmail.com se ve el rechazo.
+- Las credenciales de prueba y el detalle por rol se entregan en el formulario docente, NO en el repo.
+
+QUÉ CONTROLES SE ACTIVARON
+1 acceso por rol · 2 permisos por rol (cliente no ve costo; precio solo asesor/gerencia)
+3 validación de entradas + Ley 1581 · 4 clave de Gemini en variable de entorno (no en la interfaz ni en el repo)
+5 solo datos del caso · 6 trazabilidad (horas y usuario por cotización) · 7 respaldo (commits + Supabase)
+8 la IA no fija precios; el asesor confirma.
+
+DESPUÉS DE LA CALIFICACIÓN
+- Bajar la publicación de Vercel.
+- Revocar la clave de Gemini.
+- Retirar accesos al repo y a Make; borrar datos de prueba.
+
+PENDIENTE
+- Escenario de Make con los cuatro eventos y plazo de 2 minutos para el jurado.
